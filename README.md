@@ -4,7 +4,7 @@
 
 I'm an **ML engineer** working primarily on OCR, Russian handwriting recognition and handwritten math. Also I work with various technologies across multiple domains such as **system-level C/C++**, **game dev** and **mobile apps** with **C#** `Unity` and `Kotlin`.
 
-[web-page][portfolio] | [Try the decoder](#try-the-decoder) | [OCRs](#ocr-coursework) | [Games](#games-and-systems) | [More projects](#more-projects)
+[web-page][portfolio] | [Try the decoder](#try-to-be-the-decoder) | [OCRs](#ocr-coursework) | [Games](#games-and-systems) | [More projects](#more-projects)
 
 **What if I wrote this README by hand?**
 
