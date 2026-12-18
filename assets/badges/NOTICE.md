@@ -1,10 +1,10 @@
 # Badge artwork and licensing
 
-The badges in this directory identify tools used by xImDoctor. No endorsement, sponsorship or affiliation is implied. Trademark rights remain with their respective holders. Keep this file with the SVGs if copying the set.
+The badges in this directory identify tools used by xImDoctor. No endorsement, sponsorship or affiliation is implied. Trademark rights remain with their respective holders. Keep this file with the SVGs when copying the set.
 
 ## Artwork sources
 
-The badge layout and 21 pictograms were created for the xImDoctor profile. The 12 badges listed below include artwork from other projects. Each icon is scaled proportionally and paired with a text label. Unused SVG metadata and editor data have been removed where appropriate.
+The following twelve badges use third-party artwork. The other 21 use pictograms drawn for this profile. Each icon sits beside a text label on a dark background. The artworks are scaled proportionally. SVG metadata and unused editor data have been removed where appropriate.
 
 | Badge | Artwork and terms |
 | --- | --- |
