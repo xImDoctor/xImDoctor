@@ -1,14 +1,13 @@
 
-<h1 align="center">Hi there, I am <a href="https://ximdoctor.github.io">Andrew!</a>
+<h1 align="center">Hi there, I am <a href="https://ximdoctor.github.io">Andrew</a>!
 <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" style="height:32px;"/>
 </h1>
-<h3 align="center">Software developer from Russia 🇷🇺 · ML/DL & AI Safety enthusiast · System and game dev explorer</h3>
 
 ---
 
 ## 🗃️ About me
 
-I work with varios technologies across muliple domains - **from Machine Learning** and **Data Analysis** in Python to **system-level C/C++**, **game dev** and **mobile apps** with **C#** `Unity` and `Kotlin`.
+I'm an **ML engineer specializing primarily in OCR and handwriting recognition**. I build systems that read Russian cursive, transcribe handwritten math into LaTeX and reconstruct pages that also contain printed text. Also I work with various technologies across multiple domains such as **system-level C/C++**, **game dev** and **mobile apps** with **C#** `Unity` and `Kotlin`.
 
 ### 💻 Tech Stack & Skills
 
